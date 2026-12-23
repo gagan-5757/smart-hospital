@@ -1,47 +1,39 @@
-# 🏥 NexusCare — Smart Hospital Resource Coordination
+# NexusCare — Smart Hospital Resource Coordination
 
-> A real-time hospital resource coordination platform designed to help hospitals monitor critical resources, raise emergency requests, identify suitable hospitals, and coordinate inter-hospital resource sharing through a unified operational workspace.
+NexusCare is a real-time hospital resource coordination platform that helps hospitals manage critical resources, raise emergency requests, identify hospitals with available resources, and coordinate resource sharing.
 
 **Hackathon:** Versathon 2.0  
 **Team:** CodeCatalyst  
-**Team Members:** Gagan · Chaitra Mesta
+**Team Members:** Gagan, Chaitra Mesta
 
-[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-OPEN%20PROJECT-111111?style=for-the-badge)](https://smart-hospital-sigma.vercel.app)
+**Live Demo:** https://smart-hospital-sigma.vercel.app
 
----
+## Problem Statement
 
-## 🚨 Problem Statement
+Hospitals often face shortages of critical resources such as ICU beds, blood units, and medical equipment during emergencies. Meanwhile, other hospitals may have these resources available. The absence of a centralized coordination system makes resource identification and sharing difficult.
 
-During emergencies, hospitals may face shortages of critical resources such as ICU beds, blood units, or medical equipment while another nearby hospital may have those resources available.
+## Key Features
 
-The main challenge is the lack of a unified system for:
+- Hospital resource availability monitoring.
+- Emergency resource requests.
+- Matching hospitals based on resource availability.
+- Inter-hospital resource sharing.
+- Request status tracking.
+- Real-time updates and dashboard analytics.
 
-- Monitoring resource availability across hospitals
-- Raising emergency resource requests
-- Finding hospitals with matching resources
-- Coordinating resource transfers
-- Tracking request progress
-- Maintaining operational visibility and audit history
-- Receiving real-time updates during critical events
+## Technology Stack
 
----
+- **Frontend:** Next.js, React.js, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** PostgreSQL, Prisma
+- **Real-Time:** Socket.IO
+- **Charts:** Recharts
 
-## 💡 Our Solution
+## Team CodeCatalyst
 
-**NexusCare** provides a centralized hospital coordination platform that connects multiple hospitals into a shared operational network.
+Gagan | Chaitra Mesta
 
-The system transforms emergency coordination into a structured workflow:
-
-```text
-Resource Shortage
-       ↓
-Emergency Request
-       ↓
-Smart Match
-       ↓
-Resource Lending
-       ↓
-Accept Transfer
+**Versathon 2.0**
        ↓
 Resource Received
        ↓
