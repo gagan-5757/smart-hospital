@@ -34,9 +34,4 @@ Hospitals often face shortages of critical resources such as ICU beds, blood uni
 Gagan | Chaitra Mesta
 
 **Versathon 2.0**
-       ↓
-Resource Received
-       ↓
-Request Fulfilled
-       ↓
-History + Audit + Notifications
+      
